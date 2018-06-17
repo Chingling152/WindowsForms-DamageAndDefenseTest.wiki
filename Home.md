@@ -1,3 +1,5 @@
+### :warning: Everything Here can be changed in the future.
+
 This wiki will only show some of the system (in case I forget how it works after 4 or 5 days in a row playing and forget my project).
 
 I just hope everything works out.
