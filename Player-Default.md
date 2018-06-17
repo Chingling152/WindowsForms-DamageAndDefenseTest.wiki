@@ -1,6 +1,6 @@
 The Default Player's Stas are :
 ***
-Level : Between 1
+:book: Level : 1
 
 :muscle: Strenght : 1-10
 
