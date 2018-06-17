@@ -1,4 +1,3 @@
-### :warning: Everything Here can be changed in the future.
 Players will only have 4 skill levels (for a while)
 
 ***Strenght*** 
