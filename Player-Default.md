@@ -10,6 +10,8 @@
 :hushed: Resistance : 1
 
 :running_man: Vigor : 1
+
+:tada: Magic : 1
 ***
 ### Sub-skills
 ***
@@ -26,6 +28,8 @@
 :zap: Lightning Damage : 0
 
 :syringe: Poison Damage : 0
+
+:high_brightness: Magic Damage : ??
 ***
 :fist_oncoming: Physical Defense : 0,05
 
@@ -34,4 +38,6 @@
 :zap: Lightning Defense : 0,25
 
 :syringe: Poison Defense : 0,25
+
+:high_brightness: Magic Defense : ??
 
