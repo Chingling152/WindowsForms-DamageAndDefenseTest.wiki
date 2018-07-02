@@ -1,4 +1,4 @@
-Players will only have 4 skill levels (for a while)
+Players will only have 5 skill levels
 
 ***Strenght*** 
 * Increase the Physical Damage (Influence of 2,5%) <- Bare Hands
