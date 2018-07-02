@@ -22,6 +22,7 @@ Players will only have 4 skill levels (for a while)
 * Decrease Magic defense (1,25%)
 
 ***Magic***
-* Decrease Physical damage and physical defense (2,5%)
+* Decrease Physical Damage and physical Defense (2,5%)
 * Every 10 levels you get a spell slot
 * Increase the Lightning Defense (1,25%)
+* Increase Magic Defense (5%)
