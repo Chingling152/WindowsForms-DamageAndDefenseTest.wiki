@@ -20,16 +20,18 @@
 :battery: Stamina : 5
 
 :weight_lifting_man: Max Weight : 1,2
+
+:black_square_button: Magic slots : 0
 ***
-:fist_oncoming: Physical Damage : 0,05
+:fist_oncoming: Physical Damage : 0,04875
 
-:fire: Fire Damage : 0
+:fire: Fire Damage : 0,0025
 
-:zap: Lightning Damage : 0
+:zap: Lightning Damage : 0,0025
 
-:syringe: Poison Damage : 0
+:syringe: Poison Damage : 0,25
 
-:high_brightness: Magic Damage : ??
+:high_brightness: Magic Damage : 0
 ***
 :fist_oncoming: Physical Defense : 0,05
 
@@ -39,5 +41,5 @@
 
 :syringe: Poison Defense : 0,25
 
-:high_brightness: Magic Defense : ??
+:high_brightness: Magic Defense : 0
 
