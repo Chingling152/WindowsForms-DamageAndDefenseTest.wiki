@@ -5,6 +5,6 @@ This wiki will only show some of the system (in case I forget how it works after
 I just hope everything works out.
 
 I'm going to try to keep this repository and the others (yes, I've created a repository for each test ...)
-These tests will help me a lot to finalize my project What is a rpg game in unity
+These tests will help me a lot to finalize my project qhat is a rpg game in unity
 
-`I need a name for this shit`
+`I dont have a name for this game yet....`
