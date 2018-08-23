@@ -33,7 +33,7 @@
 
 :high_brightness: Magic Damage : 0
 ***
-:fist_oncoming: Physical Defense : 0,00
+:fist_oncoming: Physical Defense : 0
 
 :fire: Fire Defense : 0,03
 
