@@ -31,7 +31,7 @@ E = 10%
 * :warning: **A** grade + lots os skills of influence will slightly decrease your equipment D.
 
 ## Equipment Influence skills
-* Number of influence skills = Number of times damage will be divided.
+* Number of influence skills = Number of times D. will be divided.
 * :warning: Some skills decrease the D. of the other. ([See Skills](https://github.com/Chingling152/RPG-GAME-DamageAndDefenseTest/wiki/Player-Skills))  
 **Weapons** : Strenght and Magic  
 **Armor** : Magic and Vigor/Resistence
