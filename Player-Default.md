@@ -1,7 +1,7 @@
 ## The Default Player's Stas are :
 ### Main skills
 ***
-:book: Level : 1
+:book: Level : 5
 
 :muscle: Strenght : 1
 
