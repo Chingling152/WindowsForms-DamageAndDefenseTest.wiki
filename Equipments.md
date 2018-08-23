@@ -32,7 +32,9 @@ E = 10%
 
 ## Equipment Influence skills
 * Number of influence skills = Number of times damage will be divided.
-* :warning: Some skills decrease the D. of the other. ([See Skills](https://github.com/Chingling152/RPG-GAME-DamageAndDefenseTest/wiki/Player-Skills))
-* Without influences : fixed D.
-* With influences: Your D. must be at a certain level to give minimal D.
+* :warning: Some skills decrease the D. of the other. ([See Skills](https://github.com/Chingling152/RPG-GAME-DamageAndDefenseTest/wiki/Player-Skills))  
+**Weapons** : Strenght and Magic  
+**Armor** : Magic and Vigor/Resistence
+* Without influences : D. will not increase/decrease
+* With influences: Your D. must be at a certain level to give minimal D. (above, the damage will be increased according to the grade)
 
