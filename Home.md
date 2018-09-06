@@ -1,5 +1,5 @@
-### :warning: Everything Here can be changed in the future.
+### The project is finished....
 
-This wiki will only show some utilities and functionalities of the system (in case I forget how it works after 4 or 5 days in a row playing and forget my project).
+This wiki will only show some information of the system.
 
 `I dont have a name for this game yet....`
